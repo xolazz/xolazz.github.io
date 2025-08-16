@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nicolas Geremias</title>
     <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
 </head>
 <body>
 
@@ -20,7 +22,8 @@
     </header>
 
     <main>
-        <section id="Home">
+        <section id="home">
+            <img src="./img/eu2.png" alt="Foto perfil" class="perfil">            
             <h1>Bem-vindo ao meu Portifólio de Desenvolvimento</h1>
             <p>
                 Lorem ipsum dolor sit amet consectetur adipisicing elit.
@@ -28,13 +31,58 @@
                 eius fugiat ab odit corporis nostrum tenetur error quidem
                 labore dolore, dolorum eum dolores debitis!
             </p>
-            <p>Com conhecimentos em HTML, CSS, Javascript, Blablablá</p>
-            <img src="./img/perfil.png" alt="Foto perfil" class="oi">
+            <p>Com conhecimentos em HTML, CSS, Javascript, .NET, MAUI</p>
         </section>
+
+        <section class="projetos"> 
+            <h2>Projetos</h2>
+            <div class="slider" style="
+                --width: 100px;
+                --height: 50px;
+                --quantity: 3;
+                ">
+                <div class="lista">
+                    <div class="item" style="--position: 1">
+                        <a target="_blank" href="https://youtu.be/V00zjqM__yI?si=itAqLBzFFV61mYwR"><img src="./img/Cluster.png" alt=""></a>
+                    </div>            
+
+                    <div class="item" style="--position: 2">
+                        <a target="_blank" href="https://youtu.be/WszE8fer78w?si=yhBA1NLkjop8fM4b"><img src="./img/calcMaui.png" alt=""></a>
+                    </div>            
+                    <div class="item" style="--position: 3">
+                        <a target="_blank" href="https://youtu.be/KSNF8vIBG08?si=DYQ7-XpZHhyw_hjo"><img src="./img/vetMaui2.png" alt=""></a>
+                    </div>
+                </div>
+            </div>    
+        </section>   
+
+        <section>
+            <h2>Experiencias Profssionais</h2>
+        </section>
+
     </main>
 
     <footer>
-        <p>&copy; 2025 - Nicolas Geremias</p>
+        <div class="site-footer">
+            <div class="footer-content">
+                <div class="social">
+                    <a href="https://github.com/xolazz" target="_blank"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/nicolas-geremias-69891b2a8/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+
+                <div class="contato">
+                    <p>Entre em contato</p>
+                    <a href="mailto:nicolas.tgeremias@gmail.com">nicolas.tgeremias@gmail.com</a>
+                </div>
+            </div>
+            <div class="copy">
+                <p>&copy; <span id="currentYear"></span> - Nicolas Geremias. Todos os direitos reservados</p>
+            </div>
+        </div>
     </footer>
+
+    <script>
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+    </script>
 </body>
 </html>
